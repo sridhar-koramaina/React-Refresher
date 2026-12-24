@@ -1,10 +1,12 @@
 import './App.css'
+import Post from './components/Post'
 
 function App() {
   return (
     <>
       <div>
-        <h1>Hello World!</h1>
+        <h1>Posts</h1>
+        <Post />
       </div>
     </>
   )
