@@ -6,7 +6,8 @@ function App() {
     <>
       <div>
         <h1>Posts</h1>
-        <Post />
+        <Post author="Sridhar" body="React is a JavaScript library for building user interfaces." />
+        <Post author="John Doe" body="React makes it painless to create interactive UIs." />
       </div>
     </>
   )

@@ -1,8 +1,8 @@
-function Post() {
+function Post(props) {
   return (
     <div>
-      <h2>Sridhar</h2>
-      <p>React is a JavaScript library for building user interfaces.</p>
+      <h2>{props.author}</h2>
+      <p>{props.body}</p>
     </div>
   )
 }
